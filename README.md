@@ -4,6 +4,8 @@ A small terminal emotion logger. Choose an energy/pleasantness quadrant, pick
 an emotion or enter your own, and optionally add a note. Entries are saved
 locally in a CSV file.
 
+<img src="docs/demo.gif" width="760" alt="Choose an emotion quadrant, select Joyful, and save a sample note to the local CSV.">
+
 ## Run
 
 Requires Python 3.11 or newer with `curses`, on Linux or macOS. There are no
